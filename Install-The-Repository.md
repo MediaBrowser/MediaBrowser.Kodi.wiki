@@ -4,7 +4,7 @@ Kodi has a default official repository that is installed by default when you ins
 
 You will need to download the Kodi Media Browser repository installer zip from the following location and save it to you local hard drive.
 
-Download Link
+[Download Repository Install Zip](http://cdn.mediabrowser.tv/downloads/addons/xbmb3c/xbmb3c-repo/repository.xbmb3c-1.0.2.zip)
 
 Once you have the repository zip downloaded locally follow the steps below to install the Media Browser Kodi repository.
 
