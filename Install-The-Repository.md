@@ -19,3 +19,5 @@ Scroll down to "Install from zip file"
 
 Navigate to the location you downloaded the repository zip to and select it, then use the right arrow to select and click ok
 ![repo file](https://cloud.githubusercontent.com/assets/3616162/6565506/b4b86cc4-c704-11e4-81a1-47c8927f9a6c.png)
+
+You should now have the Kodi Media Browser repository installed.
