@@ -18,4 +18,4 @@ Scroll down to "Install from zip file"
 ![zip install](https://cloud.githubusercontent.com/assets/3616162/6565507/b4b886d2-c704-11e4-85d3-83570bbbb459.png)
 
 Navigate to the location you downloaded the repository zip to and select it, then use the right arrow to select and click ok
-https://cloud.githubusercontent.com/assets/3616162/6565506/b4b86cc4-c704-11e4-81a1-47c8927f9a6c.png
+![repo file](https://cloud.githubusercontent.com/assets/3616162/6565506/b4b86cc4-c704-11e4-81a1-47c8927f9a6c.png)
