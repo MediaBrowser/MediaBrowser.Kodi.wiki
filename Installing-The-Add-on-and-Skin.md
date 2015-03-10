@@ -1,6 +1,7 @@
 Now you have the repository installed the easiest way to get both the Add-on and a Skin installed is to install the customised Confluence Skin which will automatically install the Add-on at the same time.
 
 To do this open Kodi and go back into the 
+
 **System->Settings->Add-Ons->Install from zip file**
 ![from zip](https://cloud.githubusercontent.com/assets/3616162/6565507/b4b886d2-c704-11e4-85d3-83570bbbb459.png)
 
@@ -13,7 +14,7 @@ Select the Media Browser Repository (XBMB3C)
 Select Skins
 ![skins](https://cloud.githubusercontent.com/assets/3616162/6565510/b4de6726-c704-11e4-9ed3-dd458d5bb58f.png)
 
-Select the Confluence Skin
+Select the Media Browser Confluence Skin
 ![conf skin](https://cloud.githubusercontent.com/assets/3616162/6565511/b4df299a-c704-11e4-948e-f53db738a615.png)
 
 To actually install the Skin select Install
