@@ -1,12 +1,12 @@
 ### Getting Started with Kodi and Media Browser
 
-**Install The Repository**
+**Install the Repository**
 
 The first step is to install the Kodi Media Browser repository, this allows easy access to the add-on and supported skins.
 
 [Installing The Repository](https://github.com/MediaBrowser/MediaBrowser.Kodi/wiki/Install-The-Repository)
 
-**Install The Addon and Skin**
+**Install the Addon and Skin**
 
 Once you have the repository installed you can install the Addon and Skin,
 
