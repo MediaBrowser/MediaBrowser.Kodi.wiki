@@ -4,7 +4,7 @@
 
 The first step is to install the Kodi Media Browser repository, this allows easy access to the add-on and supported skins.
 
-[Installing The Repository](https://github.com/MediaBrowser/MediaBrowser.Kodi/wiki/Install-The-Repository)
+[Installing The Repository](https://github.com/MediaBrowser/MediaBrowser.Kodi/wiki/Installing-the-Addon-and-Skin)
 
 **Install the Addon and Skin**
 
