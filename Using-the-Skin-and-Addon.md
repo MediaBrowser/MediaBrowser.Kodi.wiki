@@ -9,3 +9,5 @@ Once you select this the next prompt will probably be that the Monitoring Servic
 Once you have detected your server and restarted you should have a functioning menu system that includes your Views you have set up on the server. Each view item has a set of Recent and Active screen widgets associated with it, if there are newly added items or items in the part played state then they will show up in the widgets when you use the UP arrow when you have a menu item for that view item selected.
 
 ![screen](https://cloud.githubusercontent.com/assets/3616162/6565521/b52f7940-c704-11e4-9eb4-34a56bcea3d5.png)
+
+There are many other skins to try out in the Repository, just head back into the "Get Addons" and select a different skin.
