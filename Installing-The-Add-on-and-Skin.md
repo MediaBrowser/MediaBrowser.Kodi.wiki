@@ -19,3 +19,9 @@ Select the Media Browser Confluence Skin
 
 To actually install the Skin select Install
 ![install](https://cloud.githubusercontent.com/assets/3616162/6565513/b4e204ee-c704-11e4-9e97-58fec1ffe1ac.png)
+
+Once the skin is download and installed you will be given the option to switch to the skin
+![switch](https://cloud.githubusercontent.com/assets/3616162/6565515/b5068314-c704-11e4-9f0f-eb781ad7fa04.png)
+
+And the final prompt will ask you if you want to keep the changes
+![keep it](https://cloud.githubusercontent.com/assets/3616162/6565516/b506e750-c704-11e4-9d22-21eca778d880.png)
